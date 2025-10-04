@@ -1,0 +1,103 @@
+
+
+# Part 1
+(.venv) {~/notes/fall25/cs620/asmt2} >>> python3 part1.py
+
+
+
+Type Word: Misisipi
+
+
+Total Number of Tokens: 1654
+['Misisipi']
+Your word does not exist in: "I Have a Dream" Speech by MLK". You will get the top 5 words with the smallest Levenshtein distance.
+
+Top 5 words with the smallest distance to "Misisipi":
+['Mississippi']:3
+['Mississippi.']:4
+['oasis']:5
+['midst']:6
+['finds']:6
+
+
+
+(.venv) {~/notes/fall25/cs620/asmt2} >>> python3 part1.py
+
+
+
+Type Word: discipl
+
+
+Total Number of Tokens: 1654
+['discipl']
+Your word does not exist in: "I Have a Dream" Speech by MLK". You will get the top 5 words with the smallest Levenshtein distance.
+
+Top 5 words with the smallest distance to "discipl":
+['racial']:4
+['dignity']:4
+['still']:4
+['discords']:4
+['destiny']:4
+
+
+
+(.venv) {~/notes/fall25/cs620/asmt2} >>> python3 part1.py
+
+
+
+Type Word: Empancipa
+
+
+Total Number of Tokens: 1654
+['Empancipa']
+Your word does not exist in: "I Have a Dream" Speech by MLK". You will get the top 5 words with the smallest Levenshtein distance.
+
+Top 5 words with the smallest distance to "Empancipa":
+['meaning']:5
+['Emancipation']:5
+['many']:6
+['America']:6
+['racial']:6
+
+
+
+
+# Part 2
+
+
+
+Type A Single Word: freedom
+User Input: freedom and Predicted Next Words -> ring: 0.5000
+User Input: freedom and Predicted Next Words -> and: 0.1500
+User Input: freedom and Predicted Next Words -> We: 0.0500
+User Input: freedom and Predicted Next Words -> by: 0.0500
+User Input: freedom and Predicted Next Words -> in: 0.0500
+
+
+Type A Single Word: dream
+User Input: dream and Predicted Next Words -> that: 0.5500
+User Input: dream and Predicted Next Words -> today: 0.1800
+User Input: dream and Predicted Next Words -> I: 0.0900
+User Input: dream and Predicted Next Words -> It: 0.0900
+User Input: dream and Predicted Next Words -> deeply: 0.0900
+
+
+Type A Single Word: justice
+User Input: justice and Predicted Next Words -> I: 0.1200
+User Input: justice and Predicted Next Words -> In: 0.1200
+User Input: justice and Predicted Next Words -> Now: 0.1200
+User Input: justice and Predicted Next Words -> We: 0.1200
+User Input: justice and Predicted Next Words -> a: 0.1200
+
+
+# Part 3
+
+(.venv) {~/notes/fall25/cs620/asmt2} >>> python3 part3.py
+[nltk_data] Downloading package punkt to /home/denis/nltk_data...
+[nltk_data]   Package punkt is already up-to-date!
+['speech']
+Sentence #1: day live in a nation where they will not pass until there is an invigorating autumn of
+Sentence #2: to be self-evident: that all men are created equal."
+Sentence #3: I have a dream deeply rooted in the motels of the Negro is still sadly crippled by the color of their skin but
+
+
